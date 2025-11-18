@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Senegalese agricultural color palette */
+    --background: 48 20% 98%;
+    --foreground: 120 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 120 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 120 30% 15%;
+
+    /* Green agriculture primary */
+    --primary: 135 60% 35%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 135 60% 30%;
+
+    /* Golden/Yellow accent (Senegal sun) */
+    --secondary: 45 95% 55%;
+    --secondary-foreground: 120 30% 15%;
+    --secondary-hover: 45 95% 50%;
+
+    --muted: 120 15% 95%;
+    --muted-foreground: 120 10% 45%;
+
+    /* Earth/terracotta accent */
+    --accent: 25 70% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 120 15% 88%;
+    --input: 120 15% 88%;
+    --ring: 135 60% 35%;
+
+    --radius: 0.75rem;
+    
+    /* Custom design tokens */
+    --gradient-hero: linear-gradient(135deg, hsl(135 60% 35%), hsl(45 95% 55%));
+    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%), hsl(120 15% 97%));
+    --shadow-soft: 0 4px 20px -4px hsl(120 30% 15% / 0.1);
+    --shadow-medium: 0 10px 40px -10px hsl(120 30% 15% / 0.15);
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 120 25% 8%;
+    --foreground: 120 10% 95%;
+
+    --card: 120 20% 12%;
+    --card-foreground: 120 10% 95%;
+
+    --popover: 120 20% 12%;
+    --popover-foreground: 120 10% 95%;
+
+    --primary: 135 55% 45%;
+    --primary-foreground: 0 0% 100%;
+    --primary-hover: 135 55% 40%;
+
+    --secondary: 45 90% 50%;
+    --secondary-foreground: 120 30% 10%;
+    --secondary-hover: 45 90% 45%;
+
+    --muted: 120 15% 20%;
+    --muted-foreground: 120 10% 65%;
+
+    --accent: 25 65% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 120 15% 25%;
+    --input: 120 15% 25%;
+    --ring: 135 55% 45%;
+    
+    --gradient-hero: linear-gradient(135deg, hsl(135 55% 25%), hsl(45 90% 35%));
+    --gradient-card: linear-gradient(180deg, hsl(120 20% 12%), hsl(120 15% 15%));
+    --shadow-soft: 0 4px 20px -4px hsl(0 0% 0% / 0.3);
+    --shadow-medium: 0 10px 40px -10px hsl(0 0% 0% / 0.4);
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
